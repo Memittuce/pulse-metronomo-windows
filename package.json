@@ -1,0 +1,31 @@
+{
+  "name": "pulse-metronomo-windows",
+  "version": "1.0.0",
+  "description": "Metrónomo digital para Windows (BPM destellante, 3 sonidos, 2 temas, compás y subdivisiones)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.pulse.metronomo.win",
+    "productName": "PulseMetrónomo",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
